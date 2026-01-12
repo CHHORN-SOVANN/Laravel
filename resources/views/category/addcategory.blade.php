@@ -1,0 +1,1 @@
+<h1 style="font-size: 50px">Add Category Information</h1>
